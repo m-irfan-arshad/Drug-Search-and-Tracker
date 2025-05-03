@@ -2,9 +2,9 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.hilt.android)
-    alias(libs.plugins.compose.compiler)
+//    alias(libs.plugins.compose.compiler)
     alias(libs.plugins.ksp)
-    alias(libs.plugins.room)
+//    alias(libs.plugins.room)
     alias(libs.plugins.google.gms.google.services)
 }
 
@@ -15,7 +15,7 @@ android {
     defaultConfig {
         applicationId = "com.housecall.meditrack"
         minSdk = 29
-        targetSdk = 35
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
 
@@ -66,12 +66,15 @@ android {
 
     buildFeatures {
         compose = true
-        buildConfig = true
+//        buildConfig = true
+    }
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.1"
     }
 
-    room {
-        schemaDirectory("$projectDir/schemas")
-    }
+//    room {
+//        schemaDirectory("$projectDir/schemas")
+//    }
 //    composeOptions {
 //        kotlinCompilerExtensionVersion = "1.5.1"
 //    }
@@ -92,6 +95,10 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
+    implementation(libs.androidx.material)
+    implementation(libs.androidx.material.icons.extended)
+//    implementation(libs.androidx.navigation.runtime.ktx)
+//    implementation(libs.androidx.navigation.compose)
 
     // Networking
     implementation(libs.retrofit)
@@ -115,7 +122,7 @@ dependencies {
 
 //    Firebase using Password-Based Accounts on Android
     // Import the BoM for the Firebase platform
-    implementation(platform(libs.firebse.bom))
+//    implementation(platform(libs.firebse.bom))
 
     // Add the dependency for the Firebase Authentication library
     // When using the BoM, you don't specify versions in Firebase library dependencies

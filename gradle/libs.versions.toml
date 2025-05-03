@@ -1,6 +1,6 @@
 [versions]
 agp = "8.6.0"
-kotlin = "2.1.20"
+kotlin = "1.9.0"
 core-ktx = "1.16.0"
 junit = "4.13.2"
 androidx-junit = "1.2.1"
@@ -21,13 +21,13 @@ timber = "5.0.1"
 navigation-compose = "2.8.9"
 hilt-navigation-compose = "1.2.0"
 navigation-runtime-ktx = "2.8.9"
-hilt = "2.56"
-ksp = "2.1.20-1.0.31"
-compose-bom = "2025.04.01"
-compose = "1.8.0"
+hilt = "2.48"
+ksp = "1.9.0-1.0.13"
+compose-bom = "2024.03.00"
+compose = "1.7.0"
 room = "2.7.1"
 google-gms-google-services = "4.4.2"
-firebase-auth = "23.2.0"
+firebase-auth = "22.3.1"
 firebase-boom = "33.13.0"
 
 [libraries]
@@ -51,6 +51,7 @@ androidx-navigation-runtime-ktx = { group = "androidx.navigation", name = "navig
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation-compose" }
 androidx-multidex = { module = "androidx.multidex:multidex", version.ref = "multidex" }
 androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-material = { group = "androidx.compose.material", name = "material" }
 androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "splashscreen" }
 androidx-paging-compose = { module = "androidx.paging:paging-compose", version.ref = "paging-compose" }
 material = { module = "com.google.android.material:material", version.ref = "material" }
@@ -67,7 +68,7 @@ hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.r
 room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
 room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
 room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
-firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth", version.ref = "firebase-auth" }
 firebse-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebase-boom" }
 
 [plugins]
