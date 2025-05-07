@@ -24,16 +24,22 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.navigation.NavController
+import androidx.navigation.compose.rememberNavController
 import com.housecall.meditrack.R
+import com.housecall.meditrack.navigation.Screen
 import com.housecall.meditrack.ui.theme.ColorBackground
 import com.housecall.meditrack.ui.component.CustomButton
 
 
 @Composable
 fun WelcomeScreen(
-    onCreateAccountClick: () -> Unit,
-    onHaveAccountClick: () -> Unit
+    navController: NavController = rememberNavController(),
+    onCreateAccountClick: () -> Unit = {},
+    onHaveAccountClick: () -> Unit = {}
 ) {
+    val mainViewModel = hiltViewModel<WelcomeVM>()
     // Provide a semantic container so TalkBack knows this is a standalone screen
     Box(
         modifier = Modifier
@@ -60,7 +66,7 @@ fun WelcomeScreen(
             // Create New Account button
             CustomButton(
                 text = "Create New Account",
-                onClick = onCreateAccountClick
+                onClick = onCreateAccountClick //{ navController.navigate(Screen.CreateAccount.route) }
             )
 
             // "I already have an account" text link
@@ -73,7 +79,7 @@ fun WelcomeScreen(
                 textAlign = TextAlign.Center,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable(onClick = onHaveAccountClick)
+                    .clickable(onClick = { navController.navigate(Screen.Signin.route) }) // Navigate to SignIn screen
                     .semantics {
                         role = Role.Button
                         this.contentDescription = "I already have an account"
@@ -85,11 +91,12 @@ fun WelcomeScreen(
 }
 
 
-@Preview(showBackground = true)
+@Preview(showBackground = true, apiLevel = 34)
 @Composable
 fun WelcomeScreenPreview() {
-    WelcomeScreen(
-        onCreateAccountClick = { /*TODO*/ },
-        onHaveAccountClick = { /*TODO*/ }
+    val dummyNavController = rememberNavController()
+    WelcomeScreen(dummyNavController,
+        onCreateAccountClick = { },
+        onHaveAccountClick = { }
     )
 }

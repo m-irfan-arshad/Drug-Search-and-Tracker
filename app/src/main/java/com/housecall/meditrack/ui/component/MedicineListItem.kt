@@ -22,7 +22,7 @@ fun MedicineListItem(name: String) {
         modifier = Modifier
             .fillMaxWidth()
             .height(64.dp)
-            .padding(horizontal = 8.dp)
+            .padding(horizontal = 12.dp)
             .semantics { contentDescription = "Medicine: ${name}" },
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -37,7 +37,13 @@ fun MedicineListItem(name: String) {
             text = name,
             fontSize = 20.sp,
             color = Color.Black,
-            fontWeight = FontWeight.Normal
+            fontWeight = FontWeight.Normal,
+            modifier = Modifier.weight(1f)
+        )
+        Image(
+            painter = painterResource(id = R.drawable.ic_arrow_right),
+            contentDescription = "Arrow Right",
+            modifier = Modifier.size(48.dp)
         )
     }
 }

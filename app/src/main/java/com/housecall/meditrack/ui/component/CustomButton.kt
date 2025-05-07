@@ -35,7 +35,7 @@ fun CustomButton(
         )
     }
 }
-@Preview(showBackground = true)
+@Preview(showBackground = true, apiLevel = 34)
 @Composable
 fun CustomButtonPreview() {
     CustomButton(text = "Create New Account", onClick = {})

@@ -1,6 +1,6 @@
 [versions]
 agp = "8.6.0"
-kotlin = "1.9.0"
+kotlin = "2.1.20"
 core-ktx = "1.16.0"
 junit = "4.13.2"
 androidx-junit = "1.2.1"
@@ -21,13 +21,13 @@ timber = "5.0.1"
 navigation-compose = "2.8.9"
 hilt-navigation-compose = "1.2.0"
 navigation-runtime-ktx = "2.8.9"
-hilt = "2.48"
-ksp = "1.9.0-1.0.13"
-compose-bom = "2024.03.00"
-compose = "1.7.0"
+hilt = "2.56"
+ksp = "2.1.20-1.0.31"
+compose-bom = "2025.02.00"
+compose = "1.8.0"
 room = "2.7.1"
 google-gms-google-services = "4.4.2"
-firebase-auth = "22.3.1"
+firebase-auth = "23.2.0"
 firebase-boom = "33.13.0"
 
 [libraries]
@@ -47,6 +47,8 @@ androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling", vers
 androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview", version.ref = "compose" }
 androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest", version.ref = "compose" }
 androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4", version.ref = "compose" }
+androidx-compose-ui-util = { module = "androidx.compose.ui:ui-util" }
+androidx-compose-ui-viewbinding = { module = "androidx.compose.ui:ui-viewbinding" }
 androidx-navigation-runtime-ktx = { group = "androidx.navigation", name = "navigation-runtime-ktx", version.ref = "navigation-runtime-ktx" }
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation-compose" }
 androidx-multidex = { module = "androidx.multidex:multidex", version.ref = "multidex" }
